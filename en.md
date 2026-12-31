@@ -16,11 +16,14 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 - **Tickets**: the ID of the person who opened it and the chosen subject, deleted with the channel. What is written there stays on Discord, the bot keeps none of it.
 - **Who is in voice, only if the server logs voice**: the person's ID, the channel and the time they joined, deleted when they leave.
 - **Sanctions given with `/mod`**: the person's ID and the staff member's, the sanction, the reason and the date. Kept for one year.
+- **Monitored bots, if the server chose some**: their ID and when they went down, deleted when they are back.
 - **The welcome and goodbye messages**: their text and, if there is one, their image.
 
 When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role.
 
 If a server has a log, the bot reads the messages in its channels to log those that are edited or deleted. The latest messages stay in its working memory, never in its database, and are gone when it stops. Messages in tickets are never copied to the log. When a staff member deletes messages with `/mod`, the bot reads the latest ones in the channel, and the log may repeat how they begin.
+
+Discord also sends the bot members' status (online or not) and activity. It only looks at the bots the server asked it to monitor: the rest is ignored and never stored.
 
 ## Who can see it
 
