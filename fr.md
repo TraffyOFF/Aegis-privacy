@@ -11,6 +11,7 @@ Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien 
 - **Les réglages de chaque serveur** : la langue, les salons et les rôles choisis.
 - **Le règlement du serveur** : son texte et, s'il y en a une, son image.
 - **Les panneaux de rôles** : leur texte, leur image s'il y en a une, et les rôles proposés.
+- **Les vocaux ouverts par le bot** : l'identifiant de leur propriétaire, effacé avec le vocal.
 
 Quand tu acceptes un règlement, le bot te donne un rôle. Un bouton de rôle te le donne ou te le reprend. Le bot ne garde aucune liste des personnes qui ont accepté ou pris un rôle.
 
@@ -19,7 +20,7 @@ Le bot ne lit pas les messages des salons.
 ## Qui peut le voir
 
 - Tes réponses du bot sont visibles par toi seul.
-- Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, et qui a changé un réglage.
+- Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, qui a créé un vocal ou en a banni quelqu'un, et qui a changé un réglage.
 - Le propriétaire du bot a accès à la base, pour l'entretien et les pannes. Il voit aussi quels serveurs utilisent le bot, et le nom de qui publie ou retire un règlement ou un panneau de rôles, ou change la langue.
 
 Rien n'est vendu et rien ne sert à de la publicité.
