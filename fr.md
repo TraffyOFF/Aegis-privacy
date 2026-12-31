@@ -15,16 +15,18 @@ Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien 
 - **Les membres du serveur, seulement si le message de départ est activé** : leur identifiant et leur date d'arrivée, pour annoncer un départ manqué pendant une panne. Effacés quand la personne part, ou quand le message de départ est désactivé.
 - **Les tickets** : l'identifiant de la personne qui l'a ouvert et le sujet choisi, effacés avec le salon. Ce qui y est écrit reste sur Discord, le bot n'en garde rien.
 - **Qui est en vocal, seulement si le serveur note le vocal** : l'identifiant de la personne, le salon et l'heure d'entrée, effacés à la sortie.
+- **Les sanctions données avec `/mod`** : l'identifiant de la personne et celui du responsable, la sanction, la raison et la date. Gardées un an.
 - **Les messages de bienvenue et de départ** : leur texte et, s'il y en a une, leur image.
 
 Quand tu acceptes un règlement, le bot te donne un rôle. Un bouton de rôle te le donne ou te le reprend. Le bot ne garde aucune liste des personnes qui ont accepté ou pris un rôle.
 
-Si un serveur a un journal, le bot lit les messages de ses salons pour y noter ceux qui sont modifiés ou supprimés. Les derniers messages restent dans sa mémoire vive, jamais dans sa base, et disparaissent quand il s'arrête. Ceux des tickets ne sont jamais repris dans le journal.
+Si un serveur a un journal, le bot lit les messages de ses salons pour y noter ceux qui sont modifiés ou supprimés. Les derniers messages restent dans sa mémoire vive, jamais dans sa base, et disparaissent quand il s'arrête. Ceux des tickets ne sont jamais repris dans le journal. Quand un responsable efface des messages avec `/mod`, le bot relit les derniers du salon, et le journal peut en reprendre le début.
 
 ## Qui peut le voir
 
 - Tes réponses du bot sont visibles par toi seul.
-- Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, qui a créé un vocal ou en a banni quelqu'un, et qui a changé un réglage. Selon ce que le serveur a choisi, ils y lisent aussi les arrivées et les départs avec l'âge du compte, les messages modifiés ou supprimés, les pseudos et rôles changés, les sanctions et leur raison, les changements de salons et de droits, et les passages en vocal.
+- Les sanctions d'une personne se lisent avec `/mod`, par les administrateurs du serveur et les rôles qu'ils ont choisis. La raison est aussi écrite dans les logs du serveur, chez Discord.
+- Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, à qui le staff en a donné ou retiré un, qui a créé un vocal ou en a banni quelqu'un, et qui a changé un réglage. Selon ce que le serveur a choisi, ils y lisent aussi les arrivées et les départs avec l'âge du compte, les messages modifiés ou supprimés, les pseudos et rôles changés, les sanctions et leur raison, les changements de salons et de droits, et les passages en vocal.
 - Le propriétaire du bot a accès à la base, pour l'entretien et les pannes. Il voit aussi quels serveurs utilisent le bot, et le nom de qui publie ou retire un règlement ou un panneau de rôles, ou change la langue.
 
 Rien n'est vendu et rien ne sert à de la publicité.
@@ -35,6 +37,7 @@ Rien n'est vendu et rien ne sert à de la publicité.
 | --- | --- |
 | Règlement et panneaux de rôles | Jusqu'à « Retirer » dans `/config` |
 | Réglages d'un serveur, règlement compris | 30 jours après le départ du bot |
+| Sanctions | Un an, ou 30 jours après le départ du bot ; un avertissement peut être retiré avant |
 | Copies de secours | Les 30 dernières |
 | Messages des journaux | Jusqu'à ce qu'un responsable les efface |
 
