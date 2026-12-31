@@ -12,6 +12,8 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 - **The server's rules**: their text and, if there is one, their image.
 - **Role panels**: their text, their image if there is one, and the roles offered.
 - **Voice channels opened by the bot**: their owner's ID, deleted with the channel.
+- **The server's members, only if the goodbye message is on**: their ID and the date they joined, to announce a departure missed during an outage. Deleted when the person leaves, or when the goodbye message is turned off.
+- **The welcome and goodbye messages**: their text and, if there is one, their image.
 
 When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role.
 
