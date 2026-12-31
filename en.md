@@ -17,6 +17,7 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 - **Who is in voice, only if the server logs voice**: the person's ID, the channel and the time they joined, deleted when they leave.
 - **Sanctions given with `/mod`**: the person's ID and the staff member's, the sanction, the reason and the date. Kept for one year.
 - **Monitored bots, if the server chose some**: their ID and when they went down, deleted when they are back.
+- **Announcements written with `/mod`**: the text of the last 25, so they can be edited. Deleted with the announcement. The server's log keeps the previous text when one is edited.
 - **The welcome and goodbye messages**: their text and, if there is one, their image.
 
 When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role.
@@ -30,6 +31,7 @@ Discord also sends the bot members' status (online or not) and activity. It only
 - The bot's replies to you are visible only to you.
 - A person's sanctions can be read with `/mod`, by server administrators and the roles they chose. The reason is also written in the server's audit log, on Discord's side.
 - If a server has chosen a channel for the bot's log, anyone who can see that channel can read who accepted the rules, who took or gave back a role, who was given or lost one by staff, who created a voice channel or banned someone from one, and who changed a setting. Depending on what the server chose, they can also read arrivals and departures with the account's age, edited or deleted messages, nickname and role changes, sanctions and their reason, channel and permission changes, and time spent in voice.
+- If a server has set up its backup, a copy is posted at most once a day in one of its private channels. It can hold banned accounts with the reason, channels, roles and permissions, the bot's settings and the sanctions. The bot refuses a channel that anyone other than administrators can see. The ban list is not stored in the bot's database.
 - The bot owner can access the database for maintenance and troubleshooting. They also see which servers use the bot, and the name of whoever publishes or removes the rules or a role panel, or changes the language.
 
 Nothing is sold and nothing is used for advertising.
@@ -41,7 +43,9 @@ Nothing is sold and nothing is used for advertising.
 | Rules and role panels | Until "Remove" in `/config` |
 | A server's settings, rules included | 30 days after the bot leaves |
 | Sanctions | One year, or 30 days after the bot leaves; a warning can be removed earlier |
-| Backups | The last 30 |
+| Announcements | The last 25, until "Remove" |
+| The bot's own backups | The last 30 |
+| A server's backups, in its channel | The last 30, one year at most; the latest one stays. After "Remove", server staff delete those already posted |
 | Log messages | Until server staff delete them |
 
 ## Deleting your data
