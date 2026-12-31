@@ -14,16 +14,17 @@ Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien 
 - **Les vocaux ouverts par le bot** : l'identifiant de leur propriétaire, effacé avec le vocal.
 - **Les membres du serveur, seulement si le message de départ est activé** : leur identifiant et leur date d'arrivée, pour annoncer un départ manqué pendant une panne. Effacés quand la personne part, ou quand le message de départ est désactivé.
 - **Les tickets** : l'identifiant de la personne qui l'a ouvert et le sujet choisi, effacés avec le salon. Ce qui y est écrit reste sur Discord, le bot n'en garde rien.
+- **Qui est en vocal, seulement si le serveur note le vocal** : l'identifiant de la personne, le salon et l'heure d'entrée, effacés à la sortie.
 - **Les messages de bienvenue et de départ** : leur texte et, s'il y en a une, leur image.
 
 Quand tu acceptes un règlement, le bot te donne un rôle. Un bouton de rôle te le donne ou te le reprend. Le bot ne garde aucune liste des personnes qui ont accepté ou pris un rôle.
 
-Le bot ne lit pas les messages des salons.
+Si un serveur a un journal, le bot lit les messages de ses salons pour y noter ceux qui sont modifiés ou supprimés. Les derniers messages restent dans sa mémoire vive, jamais dans sa base, et disparaissent quand il s'arrête. Ceux des tickets ne sont jamais repris dans le journal.
 
 ## Qui peut le voir
 
 - Tes réponses du bot sont visibles par toi seul.
-- Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, qui a créé un vocal ou en a banni quelqu'un, et qui a changé un réglage.
+- Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, qui a créé un vocal ou en a banni quelqu'un, et qui a changé un réglage. Selon ce que le serveur a choisi, ils y lisent aussi les arrivées et les départs avec l'âge du compte, les messages modifiés ou supprimés, les pseudos et rôles changés, les sanctions et leur raison, les changements de salons et de droits, et les passages en vocal.
 - Le propriétaire du bot a accès à la base, pour l'entretien et les pannes. Il voit aussi quels serveurs utilisent le bot, et le nom de qui publie ou retire un règlement ou un panneau de rôles, ou change la langue.
 
 Rien n'est vendu et rien ne sert à de la publicité.
