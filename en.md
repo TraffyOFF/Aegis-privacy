@@ -10,16 +10,17 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 
 - **Each server's settings**: language, chosen channels and roles.
 - **The server's rules**: their text and, if there is one, their image.
+- **Role panels**: their text, their image if there is one, and the roles offered.
 
-When you accept a server's rules, the bot gives you a role. It keeps no list of the people who accepted.
+When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role.
 
 The bot does not read channel messages.
 
 ## Who can see it
 
 - The bot's replies to you are visible only to you.
-- If a server has chosen a channel for the bot's log, anyone who can see that channel can read who accepted the rules and who changed a setting.
-- The bot owner can access the database for maintenance and troubleshooting. They also see which servers use the bot, and the name of whoever publishes or removes the rules or changes the language.
+- If a server has chosen a channel for the bot's log, anyone who can see that channel can read who accepted the rules, who took or gave back a role, and who changed a setting.
+- The bot owner can access the database for maintenance and troubleshooting. They also see which servers use the bot, and the name of whoever publishes or removes the rules or a role panel, or changes the language.
 
 Nothing is sold and nothing is used for advertising.
 
@@ -27,14 +28,14 @@ Nothing is sold and nothing is used for advertising.
 
 | Data | Kept for |
 | --- | --- |
-| Rules | Until "Remove" in `/config` |
+| Rules and role panels | Until "Remove" in `/config` |
 | A server's settings, rules included | 30 days after the bot leaves |
 | Backups | The last 30 |
 | Log messages | Until server staff delete them |
 
 ## Deleting your data
 
-An administrator deletes the rules with "Remove", in `/config`. For anything else, or a question, use the [Issues](https://github.com/TraffyOFF/Aegis-privacy/issues) tab of this page. It is public: do not post anything personal there.
+An administrator deletes the rules and role panels with "Remove", in `/config`. For anything else, or a question, use the [Issues](https://github.com/TraffyOFF/Aegis-privacy/issues) tab of this page. It is public: do not post anything personal there.
 
 ## Other services
 
