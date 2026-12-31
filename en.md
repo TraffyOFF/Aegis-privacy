@@ -1,0 +1,41 @@
+# Aegis: your data
+
+[Français](fr.md)
+
+Aegis is a free Discord bot for running a server. It is not affiliated with Discord.
+
+*Last updated: December 31, 2026.*
+
+## What the bot keeps
+
+- **Each server's settings**: language, chosen channels and roles.
+- **The server's rules**: their text and, if there is one, their image.
+
+When you accept a server's rules, the bot gives you a role. It keeps no list of the people who accepted.
+
+The bot does not read channel messages.
+
+## Who can see it
+
+- The bot's replies to you are visible only to you.
+- If a server has chosen a channel for the bot's log, anyone who can see that channel can read who accepted the rules and who changed a setting.
+- The bot owner can access the database for maintenance and troubleshooting. They also see which servers use the bot, and the name of whoever publishes or removes the rules or changes the language.
+
+Nothing is sold and nothing is used for advertising.
+
+## How long
+
+| Data | Kept for |
+| --- | --- |
+| Rules | Until "Remove" in `/config` |
+| A server's settings, rules included | 30 days after the bot leaves |
+| Backups | The last 30 |
+| Log messages | Until server staff delete them |
+
+## Deleting your data
+
+An administrator deletes the rules with "Remove", in `/config`. For anything else, or a question, use the [Issues](https://github.com/TraffyOFF/Aegis-privacy/issues) tab of this page. It is public: do not post anything personal there.
+
+## Other services
+
+- **Discord**: the bot runs on it, under [its own policy](https://discord.com/privacy). No data is sent anywhere else.
