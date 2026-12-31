@@ -13,6 +13,7 @@ Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien 
 - **Les panneaux de rôles** : leur texte, leur image s'il y en a une, et les rôles proposés.
 - **Les vocaux ouverts par le bot** : l'identifiant de leur propriétaire, effacé avec le vocal.
 - **Les membres du serveur, seulement si le message de départ est activé** : leur identifiant et leur date d'arrivée, pour annoncer un départ manqué pendant une panne. Effacés quand la personne part, ou quand le message de départ est désactivé.
+- **Les tickets** : l'identifiant de la personne qui l'a ouvert et le sujet choisi, effacés avec le salon. Ce qui y est écrit reste sur Discord, le bot n'en garde rien.
 - **Les messages de bienvenue et de départ** : leur texte et, s'il y en a une, leur image.
 
 Quand tu acceptes un règlement, le bot te donne un rôle. Un bouton de rôle te le donne ou te le reprend. Le bot ne garde aucune liste des personnes qui ont accepté ou pris un rôle.
