@@ -1,6 +1,6 @@
 # Aegis : tes données
 
-[English](en.md)
+[English](en.md) · [Conditions d'utilisation](terms-fr.md)
 
 Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien avec Discord.
 

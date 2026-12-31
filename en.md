@@ -1,6 +1,6 @@
 # Aegis: your data
 
-[Français](fr.md)
+[Français](fr.md) · [Terms of use](terms-en.md)
 
 Aegis is a free Discord bot for running a server. It is not affiliated with Discord.
 
