@@ -24,7 +24,7 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 
 When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role.
 
-If a server has a log, the bot reads the messages in its channels to log those that are edited or deleted. The latest messages stay in its working memory, never in its database, and are gone when it stops. Messages in tickets are never copied to the log. When a staff member deletes messages with `/mod`, the bot reads the latest ones in the channel, and the log may repeat how they begin.
+If a server has a log, the bot reads the messages in its channels to log those that are edited or deleted. The latest messages stay in its working memory, never in its database, and are gone when it stops. It also holds the latest lines of the log there: if anyone other than the server owner deletes one, the bot puts it back. Messages in tickets are never copied to the log. When a staff member deletes messages with `/mod`, the bot reads the latest ones in the channel, and the log may repeat how they begin.
 
 Discord also sends the bot members' status (online or not) and activity. It only looks at the bots the server asked it to monitor: the rest is ignored and never stored.
 

@@ -24,7 +24,7 @@ Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien 
 
 Quand tu acceptes un règlement, le bot te donne un rôle. Un bouton de rôle te le donne ou te le reprend. Le bot ne garde aucune liste des personnes qui ont accepté ou pris un rôle.
 
-Si un serveur a un journal, le bot lit les messages de ses salons pour y noter ceux qui sont modifiés ou supprimés. Les derniers messages restent dans sa mémoire vive, jamais dans sa base, et disparaissent quand il s'arrête. Ceux des tickets ne sont jamais repris dans le journal. Quand un responsable efface des messages avec `/mod`, le bot relit les derniers du salon, et le journal peut en reprendre le début.
+Si un serveur a un journal, le bot lit les messages de ses salons pour y noter ceux qui sont modifiés ou supprimés. Les derniers messages restent dans sa mémoire vive, jamais dans sa base, et disparaissent quand il s'arrête. Il y garde aussi les dernières lignes du journal : si quelqu'un d'autre que le propriétaire du serveur en efface une, le bot la remet. Ceux des tickets ne sont jamais repris dans le journal. Quand un responsable efface des messages avec `/mod`, le bot relit les derniers du salon, et le journal peut en reprendre le début.
 
 Discord envoie aussi au bot le statut (en ligne ou non) et l'activité des membres. Il ne regarde que les bots que le serveur lui demande de surveiller : le reste est ignoré et n'est jamais gardé.
 
