@@ -4,7 +4,7 @@
 
 Aegis is a free Discord bot for running a server. It is not affiliated with Discord.
 
-*Last updated: January 1, 2027.*
+*Last updated: January 2, 2027.*
 
 ## What the bot keeps
 
@@ -19,10 +19,12 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 - **Monitored bots, if the server chose some**: their ID and when they went down, deleted when they are back.
 - **Announcements written with `/mod`**: the text of the last 25, so they can be edited. Deleted with the announcement. The server's log keeps the previous text when one is edited.
 - **Running polls**: the question, the choices, and who voted for what. Deleted when the poll ends or is cancelled: its message only keeps the number of votes.
+- **Suggestions**: the text, the ID of the person who wrote it, and who voted for or against. Votes are deleted as soon as the team answers, the rest when the suggestion is declined, done or deleted. The message keeps the author, the answer and the totals.
+- **Roles given automatically, if the server uses them**: the person's ID and the role, so it is not given again if they remove it. Deleted when they leave the server.
 - **Microphones muted by the bot in a voice channel**: the people's IDs, deleted once their microphone is given back.
 - **The welcome and goodbye messages**: their text and, if there is one, their image.
 
-When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role.
+When you accept a server's rules, the bot gives you a role. A role button gives you that role or takes it back. The bot keeps no list of the people who accepted or took a role with a button.
 
 If a server has a log, the bot reads the messages in its channels to log those that are edited or deleted. The latest messages stay in its working memory, never in its database, and are gone when it stops. It also holds the latest lines of the log there: if anyone other than the server owner deletes one, the bot puts it back. Messages in tickets are never copied to the log. When a staff member deletes messages with `/mod`, the bot reads the latest ones in the channel, and the log may repeat how they begin.
 
@@ -31,7 +33,8 @@ Discord also sends the bot members' status (online or not) and activity. It only
 ## Who can see it
 
 - The bot's replies to you are visible only to you.
-- While a poll is running, those who can start one see who has not voted yet, when voting is limited to a role. Nobody can see on Discord who voted for what.
+- Nobody can see on Discord who voted for what, in a poll or on a suggestion: only the totals are shown.
+- A suggestion is posted with the name of the person who wrote it.
 - A person's sanctions can be read with `/mod`, by server administrators and the roles they chose. The reason is also written in the server's audit log, on Discord's side.
 - If a server has chosen a channel for the bot's log, anyone who can see that channel can read who accepted the rules, who took or gave back a role, who was given or lost one by staff, who created a voice channel or banned someone from one, and who changed a setting. Depending on what the server chose, they can also read arrivals and departures with the account's age, edited or deleted messages, nickname and role changes, sanctions and their reason, channel and permission changes, and time spent in voice.
 - If a server has set up its backup, a copy is posted at most once a day in one of its private channels. It can hold banned accounts with the reason, channels, roles and permissions, the ID, name and roles of members, the bot's settings and the sanctions. The bot refuses a channel that anyone other than administrators can see. Neither the ban list nor the member list is stored in the bot's database.
@@ -48,6 +51,8 @@ Nothing is sold and nothing is used for advertising.
 | Sanctions | One year, or 30 days after the bot leaves; a warning can be removed earlier |
 | Announcements | The last 25, until "Remove" |
 | Poll votes | Until the poll ends |
+| Suggestions and their votes | Votes: until the answer. Suggestion: until it is declined, done or deleted |
+| Roles given automatically | Until the person leaves |
 | The bot's own backups | The last 30 |
 | A server's backups, in its channel | The last 30, one year at most; the latest one stays. After "Remove", server staff delete those already posted |
 | Log messages | Until server staff delete them |
