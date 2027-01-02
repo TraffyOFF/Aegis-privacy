@@ -21,6 +21,8 @@ Aegis is a free Discord bot for running a server. It is not affiliated with Disc
 - **Announcements written with `/mod`**: the text of the last 25, so they can be edited. Deleted with the announcement. The server's log keeps the previous text when one is edited.
 - **Running polls**: the question, the choices, and who voted for what. Deleted when the poll ends or is cancelled: its message only keeps the number of votes.
 - **Suggestions**: the text, the ID of the person who wrote it, and who voted for or against. Votes are deleted as soon as the team answers, the rest when the suggestion is declined, done or deleted. The message keeps the author, the answer and the totals.
+- **Reports waiting for an answer, if the server turned them on**: the ID of the person who reports and of the message's author, the reason, and the start of the reported message. Deleted as soon as the team answers. The message posted in the team's channel keeps all of this and the answer.
+- **Channels closed with `/mod`**: their previous permissions and the reason, deleted when they reopen.
 - **Roles given automatically, if the server uses them**: the person's ID and the role, so it is not given again if they remove it. Deleted when they leave the server.
 - **Microphones muted by the bot in a voice channel**: the people's IDs, deleted once their microphone is given back.
 - **The welcome and goodbye messages**: their text and, if there is one, their image.
@@ -36,6 +38,7 @@ Discord also sends the bot members' status (online or not) and activity. It only
 - The bot's replies to you are visible only to you.
 - Nobody can see on Discord who voted for what, in a poll or on a suggestion: only the totals are shown.
 - A suggestion is posted with the name of the person who wrote it. A discussion thread can open under it: the bot keeps nothing from it.
+- A report is read in a channel kept for the server's team, with the name of the person who reports. The author of the reported message is not told.
 - A person's sanctions can be read with `/mod`, by server administrators and the roles they chose. The reason is also written in the server's audit log, on Discord's side.
 - If a server has chosen a channel for the bot's log, anyone who can see that channel can read who accepted the rules, who took or gave back a role, who was given or lost one by staff, who created a voice channel or banned someone from one, and who changed a setting. Depending on what the server chose, they can also read arrivals and departures with the account's age, edited or deleted messages, nickname and role changes, sanctions and their reason, channel and permission changes, and time spent in voice.
 - If a server has set up its backup, a copy is posted at most once a day in one of its private channels. It can hold banned accounts with the reason, channels, roles and permissions, the ID, name and roles of members, the bot's settings and the sanctions. The bot refuses a channel that anyone other than administrators can see. Neither the ban list nor the member list is stored in the bot's database.
@@ -53,6 +56,7 @@ Nothing is sold and nothing is used for advertising.
 | Announcements | The last 25, until "Remove" |
 | Poll votes | Until the poll ends |
 | Suggestions and their votes | Votes: until the answer. Suggestion: until it is declined, done or deleted |
+| Reports | Until the team answers |
 | Roles given automatically | Until the person leaves |
 | The bot's own backups | The last 30 |
 | A server's backups, in its channel | The last 30, one year at most; the latest one stays. After "Remove", server staff delete those already posted |

@@ -21,6 +21,8 @@ Aegis est un bot Discord gratuit pour administrer un serveur. Il n'a aucun lien 
 - **Les annonces écrites avec `/mod`** : le texte des 25 dernières, pour pouvoir les corriger. Effacé avec l'annonce. Le journal du serveur en garde l'ancien texte quand elles sont corrigées.
 - **Les sondages en cours** : la question, les choix, et qui a voté quoi. Effacés quand le sondage se termine ou s'annule : le message ne garde que le nombre de voix.
 - **Les suggestions** : le texte, l'identifiant de la personne qui l'a écrite, et qui a voté pour ou contre. Les votes s'effacent dès que l'équipe répond, le reste quand la suggestion est refusée, faite ou supprimée. Le message garde l'auteur, la réponse et les totaux.
+- **Les signalements en attente, si le serveur les a allumés** : l'identifiant de la personne qui signale et celui de l'auteur du message, la raison, et le début du message signalé. Effacés dès que l'équipe répond. Le message posté dans le salon de l'équipe garde tout cela et la réponse.
+- **Les salons fermés avec `/mod`** : leurs droits d'avant et la raison, effacés à la réouverture.
 - **Les rôles donnés d'office, si le serveur s'en sert** : l'identifiant de la personne et le rôle, pour ne pas le lui redonner si elle l'enlève. Effacés quand elle quitte le serveur.
 - **Les micros coupés par le bot dans un vocal** : l'identifiant des personnes, effacé quand leur micro leur est rendu.
 - **Les messages de bienvenue et de départ** : leur texte et, s'il y en a une, leur image.
@@ -36,6 +38,7 @@ Discord envoie aussi au bot le statut (en ligne ou non) et l'activité des membr
 - Tes réponses du bot sont visibles par toi seul.
 - Personne ne voit dans Discord qui a voté quoi, ni pour un sondage ni pour une suggestion : seuls les totaux s'affichent.
 - Une suggestion est publiée avec le nom de la personne qui l'a écrite. Un fil de discussion peut s'ouvrir dessous : le bot n'en garde rien.
+- Un signalement se lit dans un salon réservé à l'équipe du serveur, avec le nom de la personne qui signale. L'auteur du message signalé n'est pas prévenu.
 - Les sanctions d'une personne se lisent avec `/mod`, par les administrateurs du serveur et les rôles qu'ils ont choisis. La raison est aussi écrite dans les logs du serveur, chez Discord.
 - Si un serveur a choisi un salon pour le journal du bot, ceux qui voient ce salon y lisent qui a accepté le règlement, qui a pris ou rendu un rôle, à qui le staff en a donné ou retiré un, qui a créé un vocal ou en a banni quelqu'un, et qui a changé un réglage. Selon ce que le serveur a choisi, ils y lisent aussi les arrivées et les départs avec l'âge du compte, les messages modifiés ou supprimés, les pseudos et rôles changés, les sanctions et leur raison, les changements de salons et de droits, et les passages en vocal.
 - Si un serveur a installé la sauvegarde, une copie est postée au plus une fois par jour dans un de ses salons privés. Elle peut contenir les comptes bannis avec la raison, les salons, rôles et droits, l'identifiant, le nom et les rôles des membres, les réglages du bot et les sanctions. Le bot refuse un salon visible par d'autres que les administrateurs. Ni la liste des bannis ni celle des membres ne sont gardées dans la base du bot.
@@ -53,6 +56,7 @@ Rien n'est vendu et rien ne sert à de la publicité.
 | Annonces | Les 25 dernières, jusqu'à « Retirer » |
 | Votes d'un sondage | Jusqu'à sa fin |
 | Suggestions et leurs votes | Votes : jusqu'à la réponse. Suggestion : jusqu'à ce qu'elle soit refusée, faite ou supprimée |
+| Signalements | Jusqu'à la réponse de l'équipe |
 | Rôles donnés d'office | Jusqu'au départ de la personne |
 | Copies de secours du bot | Les 30 dernières |
 | Sauvegardes d'un serveur, dans son salon | Les 30 dernières, un an au plus ; la dernière reste. Après « Retirer », un responsable efface celles déjà postées |
